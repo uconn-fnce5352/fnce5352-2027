@@ -1,0 +1,17 @@
+# Who reviews what. GitHub automatically requests a review from the owner
+# when a pull request touches these paths.
+#
+# Default: Matt reviews anything not matched below.
+*                    @mattmcd71
+
+# Part 1 (R): Matt
+/part1-r/            @mattmcd71
+
+# Part 2 (Python): Ed
+# PLACEHOLDER: replace ED_GITHUB_USERNAME with Ed's GitHub username, then uncomment.
+# /part2-python/     @ED_GITHUB_USERNAME
+
+# Shared files: both instructors
+# /README.md         @mattmcd71 @ED_GITHUB_USERNAME
+# /syllabus/         @mattmcd71 @ED_GITHUB_USERNAME
+# /setup/            @mattmcd71 @ED_GITHUB_USERNAME
